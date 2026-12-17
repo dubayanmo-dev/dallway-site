@@ -7,11 +7,11 @@
 <meta name="description" content="سياسة الخصوصية لخدمة دال وي. Dallway privacy policy.">
 <link rel="canonical" href="https://dallway.com/privacy.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0E1B2E">
+<meta name="theme-color" content="#0C3327">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#0E1B2E;--soft:#3C4756;--line:#0E1B2E;--brass:#6F5326}
+:root{color-scheme:light;--bg:#fff;--ink:#0C3327;--soft:#3C4756;--line:#0C3327;--brass:#6F5326}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
 :root[lang=en] body{font-family:"Inter Tight",system-ui,sans-serif;line-height:1.55}
@@ -42,7 +42,7 @@ a{color:var(--brass)}
 <body>
 <header class="top"><div class="in">
   <a class="logo" href="index.html" aria-label="Dallway · دال وي"><span class="lg" dir="ltr"><svg class="lgm" viewBox="0 0 64 64" aria-hidden="true"><clipPath id="markclip"><path d="M4 0 H30 A32 32 0 0 1 30 64 H4 Z"/></clipPath><g clip-path="url(#markclip)" fill="currentColor"><rect y="0" width="64" height="2"/><rect y="7" width="64" height="3"/><rect y="15" width="64" height="5"/><rect y="25" width="64" height="7"/><rect y="37" width="64" height="10"/><rect y="52" width="64" height="12"/></g></svg><span class="lgw">Dall<br>way</span><span class="lgr"></span><span class="lga" dir="rtl" lang="ar">دال<br>وي</span></span></a>
-  <button class="lang" id="lang" type="button">English</button>
+  <button class="lang" id="lang" type="button">🇺🇸 English</button>
 </div></header>
 
 <main class="doc">
@@ -144,7 +144,7 @@ a{color:var(--brass)}
   const root = document.documentElement, btn = document.getElementById('lang');
   function setLang(l) {
     root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
-    btn.textContent = l === 'ar' ? 'English' : 'العربية';
+    btn.textContent = l === 'ar' ? '🇺🇸 English' : '🇸🇦 العربية';
     document.title = l === 'ar' ? 'سياسة الخصوصية · Dallway' : 'Privacy policy · Dallway';
     try { localStorage.setItem('dallway-lang', l); } catch (e) {}
   }
