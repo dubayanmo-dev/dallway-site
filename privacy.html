@@ -146,10 +146,10 @@ a{color:var(--brass)}
     root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
     btn.textContent = l === 'ar' ? '🇺🇸 English' : '🇸🇦 العربية';
     document.title = l === 'ar' ? 'سياسة الخصوصية · Dallway' : 'Privacy policy · Dallway';
-    try { localStorage.setItem('dallway-lang', l); } catch (e) {}
+    try { const s = localStorage.getItem('dallway-lang'); if (l === 'ar' || !s || s === 'ar' || s === 'en') localStorage.setItem('dallway-lang', l); } catch (e) {}
   }
   btn.addEventListener('click', () => setLang(root.lang === 'ar' ? 'en' : 'ar'));
-  try { if (localStorage.getItem('dallway-lang') === 'en') setLang('en'); } catch (e) {}
+  try { const s = localStorage.getItem('dallway-lang'); if (s && s !== 'ar') setLang('en'); } catch (e) {}
 }
 </script>
 </body>
