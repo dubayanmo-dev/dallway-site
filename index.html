@@ -7,7 +7,7 @@
 <meta name="description" content="دال وي: دليلك إلى فرص المنافسات والاستثمار في السعودية. للشركات: المنافسات المعلنة المناسبة لنشاطك كل صباح. للمستثمرين: الفرص الاستثمارية المتاحة. Your way to tender and investment opportunities in Saudi Arabia.">
 <link rel="canonical" href="https://dallway.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0B1A30">
+<meta name="theme-color" content="#0E1B2E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dallway.com/">
 <meta property="og:title" content="دال وي · Dallway">
@@ -16,166 +16,266 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700&family=Barlow:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter+Tight:wght@400;500;600&display=swap">
 <style>
-/* Brand v3 "The guide": Dallway as the trusted guide to opportunity.
-   Midnight #0B1A30 · Brass #C9A66B · Bronze #7A5C2E · Brass tint #F1E6D0 · Ivory #F7F4EC. Green is kept for status tags only.
-   Noto Kufi Arabic + Barlow for the name and headings; IBM Plex Sans Arabic / Inter body.
-   Logo: "Open Dal" mark (one stroke that reads as D and as د, brass stem) + DALLWAY in spaced capitals + دال وي.
-   Positioning: a guide to opportunity. Companies → tenders. Investors → investment opportunities. */
-:root{color-scheme:light dark;
---navy:var(--navy);--signal:var(--signal);--deep:#7A5C2E;--mintl:#F1E6D0;
---bg:light-dark(#F7F4EC,#08131F);--panel:light-dark(#FFFFFF,#0F1D30);--ink:light-dark(var(--navy),#E8EDF2);--soft:light-dark(#5B6573,#9AA8B6);
---line:light-dark(#E6E0D2,#213040);--green:light-dark(var(--deep),var(--signal));--mint:light-dark(var(--mintl),#3A2F1C);
---btn:light-dark(var(--navy),var(--signal));--btnink:light-dark(#FFFFFF,#0A141F)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Dallway site, 2026 redesign.
+   Navy #0E1B2E · Brass #C9A565 · Bronze #6F5326 · Tint #EEF1F5 · White.
+   Inter Tight for English; Noto Kufi Arabic headings + IBM Plex Sans Arabic body for Arabic.
+   Layout: small label on the inline-start side, large tight headline beside it, ruled lists, stripe transitions. */
+:root{color-scheme:light;--navy:#0E1B2E;--ink:#0E1B2E;--soft:#5A6472;--sub:#3C4756;--tint:#EEF1F5;--brass:#C9A565;--bronze:#6F5326;--signal:#C9A565;--hair:#C9D0DA;--rule:#0E1B2E;--pad:clamp(16px,3vw,40px);--sec:clamp(56px,8vw,120px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-:root[lang=en] body{font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6}
-h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;font-weight:600;line-height:1.2;margin:0;text-wrap:balance}
-:root[lang=en] h1,:root[lang=en] h2,:root[lang=en] h3{font-family:Barlow,"Noto Kufi Arabic",sans-serif;letter-spacing:-0.015em;line-height:1.08}
-h2{font-size:clamp(30px,4vw,46px)}p{margin:0}a{color:inherit}
-.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--green)}
-.eyebrow::before{content:"";width:8px;height:8px;background:var(--signal)}
-.lede{color:var(--soft);margin-top:14px;max-width:38em;font-size:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:12px;background:var(--btn);color:var(--btnink);font:inherit;font-weight:600;text-decoration:none;border:0;cursor:pointer}
-.btn:disabled{opacity:.6;cursor:wait}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-:root[dir=rtl] .ar{transform:scaleX(-1)}
-.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:20px;padding:2px 10px;background:var(--mint);color:var(--green)}
-.tag{background:light-dark(#DDEFE7,#12352C);color:light-dark(#0B5A42,#34D399)}
-.tag.inv{background:light-dark(#F1E6D0,#3A2F1C);color:light-dark(#5E4520,#E3C894)}
-:focus-visible{outline:3px solid var(--signal);outline-offset:3px}html{scroll-padding-top:84px;scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+:root[lang=en] body{font-family:"Inter Tight",system-ui,sans-serif;line-height:1.4}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;font-weight:600;line-height:1.3;text-wrap:balance}
+:root[lang=en] :is(h1,h2,h3,h4){font-family:"Inter Tight",system-ui,sans-serif;line-height:1.02;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4.4vw,66px)}
+:root[lang=en] h2{font-size:clamp(36px,5.4vw,84px);line-height:.98;letter-spacing:-.035em}
+h3{font-size:clamp(22px,2.2vw,30px)}
+:root[lang=en] h3{font-size:clamp(24px,2.5vw,36px)}
+a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.band{padding:var(--sec) var(--pad);display:flex;flex-direction:column;gap:clamp(40px,5vw,80px)}
+.tint{background:var(--tint)}
+.cols{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-start}
+.cols>.eyebrow,.cols>.faqhead{flex:1 1 200px}
+.cols>.main{flex:3 1 480px}
+.eyebrow{font-size:18px;color:var(--soft)}
+.lede{font-size:20px;max-width:34em;margin-top:24px;color:var(--sub)}
+.note{font-size:16px;max-width:46em;margin-top:12px;color:var(--sub)}
+.tlink{align-self:flex-start;padding:12px 0}
+
+/* logo: striped D + stacked name (option N) */
+.logo{display:inline-flex;text-decoration:none}
+.lg{display:inline-flex;align-items:center;gap:.24em;font-size:46px;line-height:1}
+.lgm{width:1em;height:1em;flex:none}
+.lgw{font-family:"Inter Tight",system-ui,sans-serif;font-weight:600;font-size:.64em;line-height:.84;letter-spacing:-.05em}
+.lgr{width:1px;height:1em;background:currentColor;opacity:.45}
+.lga{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:500;font-size:.44em;line-height:1.08;white-space:nowrap}
+
+/* call-to-action block with arrow */
+.cta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;width:100%;min-height:92px;padding:16px 18px;border:0;border-radius:10px;background:#fff;color:var(--navy);font:inherit;font-size:clamp(19px,1.6vw,23px);font-weight:500;text-align:start;text-decoration:none;cursor:pointer}
+.cta::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11M9 4l4 4-4 4' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E") center/14px no-repeat}
+.cta.dark{background:var(--navy);color:#fff}
+.cta.dark::after{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11M9 4l4 4-4 4' fill='none' stroke='%230E1B2E' stroke-width='1.6'/%3E%3C/svg%3E")}
+:root[dir=rtl] .cta::after{transform:scaleX(-1)}
+.cta:hover{opacity:.9}.cta:disabled{opacity:.6;cursor:wait}
+
+/* stripes */
+.stripes{display:flex;flex-direction:column;gap:14px}
+.stripes i{display:block;background:#fff}
+.stripes i:nth-child(1){height:1px}.stripes i:nth-child(2){height:2px}.stripes i:nth-child(3){height:4px}.stripes i:nth-child(4){height:6px}
+.stripes i:nth-child(5){height:9px}.stripes i:nth-child(6){height:12px}.stripes i:nth-child(7){height:16px}.stripes i:nth-child(8){height:22px}
+
+/* hero */
+.heroband{color:#fff;background-color:#0B1A30;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,rgba(255,255,255,0) 1px 22px,rgba(0,0,0,.10) 22px 23px,rgba(255,255,255,0) 23px 46px),radial-gradient(ellipse 34% 30% at 78% 74%,rgba(201,150,101,.55),rgba(201,150,101,0) 70%),radial-gradient(ellipse 50% 60% at 70% 40%,#2F5F94,rgba(47,95,148,0) 72%),radial-gradient(ellipse 40% 55% at 22% 62%,#071222,rgba(7,18,34,0) 75%),linear-gradient(180deg,#0A1930,#1B426F)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px var(--pad);border-bottom:1px solid rgba(255,255,255,.22)}
+.nav{display:flex;gap:28px}
+.nav a,.start{text-decoration:none;padding:12px 0}
+.nav a:hover,.lang:hover{opacity:.7}
+.tools{display:flex;align-items:center;gap:24px}
+.lang{min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:5px}
+:root[lang=en] .lang{font-family:"IBM Plex Sans Arabic",sans-serif}
+:root[lang=ar] .lang{font-family:"Inter Tight",system-ui,sans-serif}
+.start{text-decoration:underline}
+.hero{display:flex;flex-wrap:wrap;gap:40px 48px;padding:clamp(24px,3vw,40px) var(--pad) clamp(80px,12vw,180px)}
+.hero h1{flex:1.15 1 420px;font-size:clamp(56px,9.4vw,150px);line-height:1.15}
+:root[lang=en] .hero h1{font-size:clamp(60px,10.6vw,168px);line-height:.9;letter-spacing:-.045em}
+.herocol{flex:1 1 380px;display:flex;flex-direction:column;gap:40px;padding-top:12px;font-size:clamp(19px,1.6vw,23px)}
+.kicker{color:#DCC08C;margin-bottom:8px}
+.herolede{max-width:27em;line-height:1.45}
+:root[lang=en] .herolede{line-height:1.25}
+.paths{display:flex;flex-direction:column}
+.paths a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.45);text-decoration:none}
+.paths a:hover{border-bottom-color:#fff}
+.paths span{display:flex;flex-direction:column;gap:2px}.paths b{font-weight:400}.paths small{font-size:15px;color:#B9C2CF}
+.paths i{flex:none;width:16px;height:16px;border-radius:50%;background:#fff}
+@media(max-width:860px){.nav{display:none}}
+
+/* idea */
+.ideatext{flex:1.4 1 320px;display:flex;flex-direction:column;gap:20px;font-size:20px}
+.ideatext p{max-width:30em}
+.stage{flex:1.6 1 340px;border-radius:10px;background:var(--navy);padding:clamp(14px,2vw,28px)}
+.mail{margin:0;display:flex;flex-direction:column;gap:12px}
+.mail .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;font-size:15px;padding:4px 4px 12px;border-bottom:1px solid rgba(255,255,255,.3)}
+.mlg{display:flex;align-items:center;gap:8px;font-family:"Inter Tight",system-ui,sans-serif;font-size:18px;font-weight:600;letter-spacing:-.04em}
+.mlg svg{width:18px;height:18px}
+.mail .bd{display:flex;flex-direction:column;gap:12px}
+.tcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 16px;align-items:center;background:#fff;color:var(--navy);border-radius:8px;padding:14px 16px}
+.score{grid-row:span 3;font-family:"Inter Tight",system-ui,sans-serif;font-size:44px;font-weight:600;line-height:1;letter-spacing:-.04em;width:34px;text-align:center}
+.tcard .tag{font-size:13px;color:var(--bronze)}
+:root[lang] .tcard h3{font-family:inherit;font-size:18px;line-height:1.3;letter-spacing:0;font-weight:600}
+.tcard p{font-size:15px;color:var(--soft);line-height:1.4}
+.sample{color:#B9C2CF;font-size:13px;padding:12px 4px 0}
+.facts{border-top:1px solid var(--rule);padding-top:20px}
+.factgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
+@media(max-width:900px){.factgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.factgrid div{display:flex;flex-direction:column;gap:10px}
+.factgrid b{font-family:"Inter Tight",system-ui,sans-serif;font-size:clamp(44px,5.4vw,96px);font-weight:600;line-height:.9;letter-spacing:-.045em;white-space:nowrap}
+.factgrid span{font-size:18px;line-height:1.35}
+
+/* companies */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;counter-reset:step}
+.step{counter-increment:step;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto minmax(88px,1fr) auto auto;gap:0 16px;background:#fff;border-radius:10px;padding:20px;min-height:260px}
+.step .n::before{content:counter(step,decimal-leading-zero);font-family:"Inter Tight",system-ui,sans-serif}
+.step small{font-size:18px;color:var(--bronze);grid-column:2;grid-row:1}
+:root[lang] .step h3{grid-column:1/-1;grid-row:3;font-size:26px;margin-bottom:10px}
+.step p{grid-column:1/-1;grid-row:4;color:var(--sub)}
+.step:last-child{background:var(--navy);color:#fff}
+.step:last-child small{color:#DCC08C}.step:last-child p{color:#D5DBE4}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:32px;counter-reset:tile}
+.tiles li{counter-increment:tile;display:flex;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:20px}
+.tiles li::before{content:counter(tile,decimal-leading-zero);font-family:"Inter Tight",system-ui,sans-serif;color:var(--soft);font-variant-numeric:tabular-nums}
+.tiles svg{display:none}
+
+/* sample lists (tenders and investment opportunities) */
+.tdx,.rgx{display:flex;flex-direction:column;gap:20px}
+.rgls{border-top:1px solid var(--rule)}
+.rgls a{display:grid;grid-template-columns:150px minmax(0,3fr) minmax(0,1.5fr);gap:4px 32px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.rgls a:hover .rgt{text-decoration:underline}
+.rga{grid-row:1/3;display:flex;align-items:baseline;gap:8px;font-family:"Inter Tight",system-ui,sans-serif;font-size:52px;font-weight:600;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.rga span{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:15px;font-weight:400;letter-spacing:0;line-height:1.2;color:var(--soft)}
+:root[lang=en] .rga span{font-family:inherit}
+.rgb{display:contents}
+.rgt{grid-column:2;grid-row:1;font-size:21px;font-weight:600;line-height:1.35}
+:root[lang=en] .rgt{line-height:1.2}
+.tde{grid-column:2;grid-row:2;font-size:16px;color:var(--sub)}
+.rgm{grid-column:3;font-size:15px;line-height:1.5;color:var(--sub)}
+.rg .rgb>.rgm:nth-child(2){grid-column:2;grid-row:2;font-size:16px}
+.rg .rgb>.rgm:nth-child(3){grid-row:1/3}
+.rg .rgls a{grid-template-columns:240px minmax(0,3fr) minmax(0,1.5fr)}
+.tdn{font-size:14px;color:var(--soft)}
+.regs{display:flex;flex-direction:column;gap:clamp(32px,4vw,56px)}
+.rg h4{font-size:clamp(20px,2vw,28px);padding-bottom:16px}
+.rg h4 .rgk{color:#DCC08C}
+@media(max-width:760px){.rgls a,.rg .rgls a{grid-template-columns:minmax(0,1fr)}.rga,.rgt,.tde,.rgm,.rg .rgb>.rgm:nth-child(2),.rg .rgb>.rgm:nth-child(3){grid-column:1;grid-row:auto}.rga{margin-bottom:8px}}
+
+/* investors */
+.invsec{background:var(--navy);color:#fff;--rule:rgba(255,255,255,.5);--soft:#B9C2CF;--sub:#D5DBE4}
+.icards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 32px;counter-reset:ic}
+.icard{counter-increment:ic;display:flex;flex-direction:column;gap:12px;padding:18px 0 28px;border-top:1px solid var(--rule)}
+.icard::before{content:counter(ic,decimal-leading-zero);font-family:"Inter Tight",system-ui,sans-serif;color:#DCC08C}
+:root[lang] .icard h3{font-size:26px}.icard p{color:var(--sub)}
+.cta.big{min-height:120px;padding:20px}
+.cta.big::after{width:36px;height:36px;background-size:16px}
+.ctatext{display:flex;flex-direction:column;gap:6px}
+.ctatext small{font-size:16px;font-weight:400;color:var(--bronze)}
+.ctatext span{font-size:clamp(24px,2.6vw,38px);font-weight:600}
+:root[lang=en] .ctatext span{letter-spacing:-.02em}
+
+/* join */
+.joinwrap{display:flex;flex-wrap:wrap;gap:40px 48px}
+.joinside{flex:1 1 340px;display:flex;flex-direction:column;gap:24px}
+.joinside h2{font-size:clamp(36px,5.4vw,84px)}
+:root[lang=en] .joinside h2{font-size:clamp(44px,6.4vw,100px);line-height:.94;letter-spacing:-.04em}
+.joinside p{font-size:20px;max-width:24em}
+.form{flex:1.2 1 380px;display:flex;flex-direction:column;gap:22px}
+.form label,.form legend{font-size:15px;color:var(--sub)}
+.form input[type=text],.form input[type=email],.form input[type=tel],.form select,.form textarea{display:block;width:100%;margin-top:4px;padding:10px 0;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;color:var(--ink);font:inherit;font-size:20px}
+.form textarea{min-height:76px;resize:vertical}
+.form fieldset{border:0;padding:0;margin:0}
+.form fieldset[hidden],.form label[hidden]{display:none}
+.form legend{padding:0 0 6px}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 24px}
+.boxes label{display:flex;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid var(--hair);font-size:17px;color:var(--ink)}
+.form input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:var(--navy)}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg label{display:flex;align-items:center;min-height:64px;padding:12px 16px;border:1px solid var(--navy);border-radius:10px;font-size:18px;color:var(--navy);cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--navy);color:#fff}
+.seg label:has(input:focus-visible){outline:2px solid var(--brass);outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px 24px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:16px!important;line-height:1.5}
+.consent input{margin-top:4px}
+.msg{border-radius:10px;padding:16px;background:var(--tint)}.msg[hidden]{display:none}
+.err{color:#A12A1D;font-size:15px}.err:empty{display:none}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* faq */
+.faqhead{display:flex;flex-direction:column;gap:16px}
+.faqhead h2{font-size:clamp(28px,3.2vw,48px)}
+:root[lang=en] .faqhead h2{font-size:clamp(32px,3.6vw,54px);line-height:1;letter-spacing:-.03em}
+.faqlist{border-top:1px solid var(--rule)}
+.faqlist details{border-bottom:1px solid var(--rule)}
+.faqlist summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 0;font-size:clamp(20px,2vw,28px);font-weight:500;cursor:pointer;list-style:none}
+.faqlist summary::-webkit-details-marker{display:none}
+.faqlist summary::after{content:"+";flex:none;font-family:"Inter Tight",system-ui,sans-serif;font-size:30px;font-weight:400;line-height:1;transition:transform .2s}
+.faqlist details[open] summary::after{transform:rotate(45deg)}
+.faqlist details p{color:var(--sub);max-width:40em;padding-bottom:24px}
+
+/* footer */
+.foot{background:var(--navy);color:#fff}
+.foot .stripes{background:var(--tint)}
+.foot .stripes i{background:var(--navy)}
+.footin{padding:var(--sec) var(--pad) 32px;display:flex;flex-direction:column;gap:clamp(48px,6vw,96px)}
+.footcta{display:flex;flex-wrap:wrap;gap:32px 48px;align-items:flex-end;justify-content:space-between}
+.footline{flex:2 1 420px;font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;font-weight:600;font-size:clamp(44px,7vw,110px);line-height:1.2;text-wrap:balance}
+:root[lang=en] .footline{font-family:"Inter Tight",system-ui,sans-serif;font-size:clamp(48px,8.4vw,132px);line-height:.9;letter-spacing:-.045em}
+.footcta .cta{flex:1 1 280px;width:auto}
+.footmeta{display:flex;flex-wrap:wrap;gap:32px 48px;border-top:1px solid rgba(255,255,255,.5);padding-top:24px;font-size:16px}
+.footmeta .logo{flex:1 1 200px}
+.foot .lg{font-size:64px}
+.ft1{flex:2 1 360px;color:#D5DBE4;max-width:44em}
+.contact{flex:1 1 200px;display:flex;flex-direction:column;gap:6px}
+.contact p:last-child{color:#B9C2CF}
 </style>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 72 64"><path fill="none" stroke="currentColor" stroke-width="10" d="M22 5 H36 C55 5 66 15 66 32 C66 49 55 59 36 59 H2"/><rect x="22" y="20" width="10" height="24" style="fill:var(--signal)"/></symbol>
+  <symbol id="mark" viewBox="0 0 64 64"><clipPath id="markclip"><path d="M4 0 H30 A32 32 0 0 1 30 64 H4 Z"/></clipPath><g clip-path="url(#markclip)" fill="currentColor"><rect y="0" width="64" height="2"/><rect y="7" width="64" height="3"/><rect y="15" width="64" height="5"/><rect y="25" width="64" height="7"/><rect y="37" width="64" height="10"/><rect y="52" width="64" height="12"/></g></symbol>
 </svg>
 
-<style>
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px)}
-.logo{display:flex;align-items:center;text-decoration:none;color:var(--ink)}
-.lg{display:inline-flex;align-items:stretch;gap:var(--g,12px)}
-.lg .nm{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--en)*0.3)}
-.lg .lar{font-family:"Noto Kufi Arabic",sans-serif;font-weight:500;font-size:var(--ar);line-height:1;white-space:nowrap;text-box:trim-both cap alphabetic}
-.lg .len{font-family:Barlow,sans-serif;font-weight:600;font-size:var(--en);letter-spacing:-0.01em;line-height:1;white-space:nowrap;text-box:trim-both cap alphabetic}
-.lg{position:relative}
-.lg .ln-mid{align-self:stretch;height:1px;background:currentColor;opacity:.3;margin-block:calc(var(--en)*-0.08)}
-.lg .ln-mid.g{opacity:1;background:linear-gradient(to right,var(--signal) 0 16%,color-mix(in srgb,currentColor 30%,transparent) 16% 100%)}
-.lg.l1{padding-bottom:calc(var(--en)*0.42)}
-.lg.l1::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:currentColor}
-.lg .sp{align-self:stretch;font-size:var(--en);height:.085em;margin-top:.02em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
-.lg .dall{position:relative;display:inline-block}
-.lg.l3 .len{padding-bottom:.2em}
-.lg.l3 .dall::after{content:"";position:absolute;left:0;right:-.02em;bottom:-.2em;height:.098em;background:currentColor}
-.lg.l3 .dall::before{content:"";position:absolute;left:0;bottom:-.2em;width:.137em;height:.098em;background:var(--signal);z-index:1}
-.lg .kd{align-self:center;font-size:var(--en);width:78%;height:.07em;background:currentColor;clip-path:polygon(0 50%,50% 0,100% 50%,50% 100%);margin-block:-.02em}
-.lg.l5 .len{position:relative;padding-bottom:.36em}
-.lg.l5 .len::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:linear-gradient(to right,var(--signal) 0 .137em,currentColor .137em 100%)}
-.lg.l3.d2 .dall::before{width:.12em}
-.lg.l3.d3 .len{padding-bottom:.1em}
-.lg.l3.d3 .dall::after,.lg.l3.d3 .dall::before{bottom:-.098em}
-.lg.d4 .D{margin-inline-end:-.045em}
-.lg.d4 .dall{letter-spacing:-.025em}
-.lg.d5 .len{letter-spacing:.03em;font-size:calc(var(--en)*0.86)}
-.lg.d5 .D{margin-inline-end:.03em}
-.lg .D{height:.7em;width:auto;vertical-align:baseline;margin-inline-end:.025em}
-.dt{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--signal);margin-inline:.1em;vertical-align:.02em}
-.lg .rule{align-self:stretch;height:1px;background:currentColor;opacity:.25;margin-top:calc(var(--en)*0.12)}
-.lg .ds{font-family:"Noto Kufi Arabic",sans-serif;font-weight:500;font-size:calc(var(--en)*0.36);opacity:.75;white-space:nowrap;line-height:1.3}
-.lg .dse{font-family:Barlow,sans-serif;font-weight:500;font-size:calc(var(--en)*0.27);letter-spacing:.22em;opacity:.75;white-space:nowrap}
-.lg .emb{width:auto;height:auto;min-height:var(--emb);aspect-ratio:1;align-self:stretch;border-radius:calc(var(--emb)*0.22);background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;flex:none;position:relative}
-.lg .emb.round{border-radius:50%}
-.lg .emb.round::after{content:"";position:absolute;inset:5%;border-radius:50%;border:1px solid rgba(255,255,255,.25)}
-.lg .emb svg{height:50%;width:auto}
-.lg .emb.e2,.lg .emb.e4{background:transparent;color:currentColor;border:1.5px solid currentColor}
-.lg .emb.e4{border-radius:50%}
-.lg .emb.e3{background:var(--mintl);color:var(--navy)}
-.lg .emb.e5{background:transparent;color:currentColor;aspect-ratio:1.1}
-.lg .emb.e5 svg{height:78%}
-.lg .emb.e2 svg,.lg .emb.e4 svg{height:46%}
-.lg .emb.e3 svg{height:50%}
-
-.foot .lg .emb.e1{background:#fff;color:var(--navy)}
-.foot .lg .emb.round::after{border-color:rgba(13,27,42,.2)}
-.top .lg{--ar:16px;--en:21px;--emb:42px;--g:10px}
-.foot .lg{--ar:24px;--en:31px;--emb:68px;--g:18px;color:#fff}
-body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-image:var(--pat);background-size:92px 88px}
-.logo svg{width:30px;height:30px;flex:none}
-.lg.g{align-items:center;gap:calc(var(--en)*.5)}
-.lg.g .gm{height:calc(var(--en)*1.35);width:auto;flex:none}
-.lg.g .gw{font-family:Barlow,sans-serif;font-weight:500;font-size:calc(var(--en)*.9);letter-spacing:.18em;line-height:1}
-.lg.g .gr{width:1px;height:calc(var(--en)*1.05);background:currentColor;opacity:.3}
-.lg.g .ga{font-family:"Noto Kufi Arabic",sans-serif;font-weight:500;font-size:calc(var(--en)*.8);line-height:1.2}
-@media(max-width:560px){.top .lg.g .gr,.top .lg.g .ga{display:none}}
-.logo .dot{color:var(--signal)}
-.nav{display:flex;gap:26px;margin-inline-start:auto}.nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--soft);padding:10px 0}.nav a:hover{color:var(--ink)}
-.lang{min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
-.top .btn{min-height:44px;padding:0 18px;font-size:15px}
-@media(max-width:860px){.nav{display:none}.lang{margin-inline-start:auto}}
-@media(max-width:420px){.top .btn{display:none}}
-</style>
+<div class="heroband" id="top">
 <header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top" aria-label="Dallway · دال وي" id="logoHead"></a>
-    <nav class="nav" aria-label="Main">
-      <a href="#companies" data-k="nav1">للشركات</a>
-      <a href="#investors" data-k="nav2">للمستثمرين</a>
-      <a href="#faq" data-k="nav4">أسئلة</a>
-    </nav>
+  <a class="logo" href="#top" aria-label="Dallway · دال وي" id="logoHead"><span class="lg" dir="ltr"><svg class="lgm" aria-hidden="true"><use href="#mark"/></svg><span class="lgw">Dall<br>way</span><span class="lgr"></span><span class="lga" dir="rtl" lang="ar">دال<br>وي</span></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#companies" data-k="nav1">للشركات</a>
+    <a href="#investors" data-k="nav2">للمستثمرين</a>
+    <a href="#faq" data-k="nav4">أسئلة</a>
+  </nav>
+  <div class="tools">
     <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
-    <a class="btn" href="#join" data-k="cta0">ابدأ مجاناً</a>
+    <a class="start" href="#join" data-k="cta0">ابدأ مجاناً</a>
   </div>
 </header>
 
-<style>
-.hero{padding-top:clamp(48px,7vw,96px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(42px,6.2vw,78px);margin-top:18px}
-.hero h1 em{font-style:normal;color:var(--green)}
-.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}
-.path{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);text-decoration:none}
-.path:hover{border-color:var(--ink)}
-.path b{font-family:"Noto Kufi Arabic",sans-serif;font-weight:600;font-size:18px;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.path span{color:var(--soft);font-size:14px;line-height:1.5}
-.path.main{background:var(--navy);border-color:var(--navy);color:#fff}.path.main span{color:#B8C4D0}
-.path svg{flex:none}.path .pi{color:var(--green);margin-bottom:6px}.path.main .pi{color:var(--signal)}
-.stage{position:relative;background:var(--navy);border-radius:24px;padding:clamp(22px,3vw,36px)}
-.mail{background:#FFFFFF;color:var(--navy);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
-.mail .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #ECEAE3}
-.mail .hd b{display:flex;align-items:center;gap:8px;font-family:"Noto Kufi Arabic",sans-serif;font-weight:600;font-size:17px}
-.mail .hd b svg{width:20px;height:20px}
-.mail .hd span{font-size:13px;color:#5B6573}
-.mail .bd{padding:14px;display:grid;gap:10px;background:#F6F5F1}
-.tcard{background:#fff;border:1px solid #E3E1DA;border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start}
-.score{grid-row:span 3;width:44px;height:44px;border-radius:12px;background:var(--mintl);color:var(--deep);display:grid;place-items:center;font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:18px}
-.score.inv{background:#E6ECF5;color:#1F3A5F}
-.tcard .tag{justify-self:start;background:var(--mintl);color:var(--deep)}.tcard .tag.inv{background:#E6ECF5;color:#1F3A5F}
-.tcard h3{font-family:inherit;font-size:15px;line-height:1.4;font-weight:600}
-.tcard p{font-size:13px;color:#5B6573;line-height:1.5}
-.sample{font-size:12px;color:#8C9AA8;text-align:center;margin-top:14px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.paths{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="hero band" id="top">
-  <div class="wrap">
+<section class="hero">
+  <h1 data-k="h1b">قبل غيرك.</h1>
+  <div class="herocol">
     <div>
-      <span class="eyebrow" data-k="eye">دليل الفرص في السعودية</span>
-      <h1><span data-k="h1a">دليلك إلى الفرص.</span> <em data-k="h1b">قبل غيرك.</em></h1>
-      <p class="lede" data-k="lead">نتابع فرص المنافسات والاستثمار المعلنة في المملكة، ونرسل لك ما يطابق المعايير التي تحددها، مع ملخص واضح وآخر موعد.</p>
-      <div class="paths">
-        <a class="path main" href="#companies"><svg class="pi" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 14l2 2 4-4"/></svg><b><span data-k="pa1">فرص المنافسات</span><svg class="ar" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span data-k="pa1s">للشركات والمؤسسات الباحثة عن مشاريع</span></a>
-        <a class="path" href="#investors"><svg class="pi" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg><b><span data-k="pa2">فرص الاستثمار</span><svg class="ar" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b><span data-k="pa2s">للمستثمرين المحليين والدوليين</span></a>
-      </div>
+      <p class="kicker" data-k="eye">دليل الفرص في السعودية</p>
+      <p class="herolede" data-k="lead">نتابع فرص المنافسات والاستثمار المعلنة في المملكة، ونرسل لك ما يطابق المعايير التي تحددها، مع ملخص واضح وآخر موعد.</p>
+    </div>
+    <div class="paths">
+      <a href="#companies"><span><b data-k="pa1">فرص المنافسات</b><small data-k="pa1s">للشركات والمؤسسات الباحثة عن مشاريع</small></span><i></i></a>
+      <a href="#investors"><span><b data-k="pa2">فرص الاستثمار</b><small data-k="pa2s">للمستثمرين المحليين والدوليين</small></span><i></i></a>
+      <a href="#sample"><span><b data-k="pa3">رسالة يومية الساعة 7:00 صباحاً</b></span><i></i></a>
+    </div>
+    <a class="cta" href="#join" data-k="cta0">ابدأ مجاناً</a>
+  </div>
+</section>
+<div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+
+<section class="band idea">
+  <div class="cols">
+    <span class="eyebrow" data-k="ide">الفكرة</span>
+    <h2 class="main" data-k="idh">مئات الإعلانات. يكفيك منها ما يناسبك.</h2>
+  </div>
+  <div class="cols" id="sample">
+    <span class="eyebrow" dir="ltr">(Dallway / <span lang="ar">دال وي</span>)</span>
+    <div class="ideatext">
+      <p data-k="cop">بدلاً من تصفّح مئات المنافسات المعلنة، تبدأ يومك بقائمة قصيرة مطابقة لمعاييرك.</p>
+      <p data-k="idp">لكل فرصة درجة مطابقة من 0 إلى 10. وإذا لم توجد فرص مناسبة لك في يومٍ ما، لا نرسل شيئاً.</p>
+      <a class="tlink" href="#companies" data-k="idl">كيف تعمل الخدمة</a>
     </div>
     <div class="stage">
       <figure class="mail" style="margin:0" aria-label="Example of the Dallway morning email">
-        <div class="hd"><b class="lg" style="color:var(--navy)"><svg aria-hidden="true" style="width:22px;height:20px"><use href="#mark"/></svg><span style="font-family:Barlow,sans-serif;font-weight:500;font-size:14px;letter-spacing:.18em;align-self:center">DALLWAY</span></b><span data-k="mailday">الأحد · 7:00 ص</span></div>
+        <div class="hd"><b class="mlg" dir="ltr"><svg aria-hidden="true"><use href="#mark"/></svg>Dallway</b><span data-k="mailday">الأحد · 7:00 ص</span></div>
         <div class="bd">
           <div class="tcard"><span class="score">9</span><span class="tag" data-k="tg1">منافسة</span><h3 data-k="t1">صيانة وتشغيل مباني مدارس</h3><p data-k="t1m">الرياض · يغلق بعد 13 يوماً · الكراسة 1,500 ر.س</p></div>
           <div class="tcard"><span class="score">8</span><span class="tag" data-k="tg2">منافسة</span><h3 data-k="t2">ترميم مركز صحي</h3><p data-k="t2m">جدة · يغلق بعد 9 أيام · الكراسة 1,000 ر.س</p></div>
@@ -185,66 +285,43 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
       <p class="sample" data-k="sample">مثال توضيحي للرسالة اليومية</p>
     </div>
   </div>
-</section>
-
-<style>
-.facts{border-block:1px solid var(--line);background:var(--panel)}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0 max(5vw,16px)}
-.facts .wrap>div{padding:26px 20px;border-inline-start:1px solid var(--line)}.facts .wrap>div:first-child{border-inline-start:0;padding-inline-start:0}
-.facts b{display:block;font-family:"Noto Kufi Arabic",sans-serif;font-weight:600;font-size:clamp(22px,3vw,32px);line-height:1.1}
-.facts span{color:var(--soft);font-size:14px}
-@media(max-width:760px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.facts .wrap>div{padding:20px 14px}.facts .wrap>div:nth-child(3){border-inline-start:0;padding-inline-start:0}.facts .wrap>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-</style>
-<section class="facts" aria-label="At a glance">
-  <div class="wrap">
-    <div><b data-k="fa1b">2</b><span data-k="fa1">مسار: منافسات واستثمار</span></div>
-    <div><b>13</b><span data-k="fa2">منطقة في المملكة</span></div>
-    <div><b>7:00</b><span data-k="fa3">كل صباح، الأحد–الخميس</span></div>
-    <div><b>0–10</b><span data-k="fa4">درجة مطابقة لكل فرصة</span></div>
+  <div class="cols facts" aria-label="At a glance">
+    <span class="eyebrow" data-k="num">بالأرقام</span>
+    <div class="main factgrid">
+      <div><b data-k="fa1b">2</b><span data-k="fa1">مسار: منافسات واستثمار</span></div>
+      <div><b>13</b><span data-k="fa2">منطقة في المملكة</span></div>
+      <div><b>7:00</b><span data-k="fa3">كل صباح، الأحد–الخميس</span></div>
+      <div><b>0–10</b><span data-k="fa4">درجة مطابقة لكل فرصة</span></div>
+    </div>
   </div>
 </section>
 
-<style>
-.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.steps{list-style:none;padding:0;margin:0;display:grid;gap:0}
-.step{position:relative;padding-inline-start:44px;padding-bottom:28px}
-.step::before{content:"";position:absolute;inset-inline-start:10px;top:26px;bottom:0;width:2px;background:var(--line)}
-.step:last-child::before{display:none}
-.step .n{position:absolute;inset-inline-start:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
-.step:last-child .n{background:var(--signal);border-color:var(--signal)}
-.step h3{font-size:21px;margin-bottom:4px}.step p{color:var(--soft)}
-.step small{display:block;font-weight:600;color:var(--green);font-size:13px}
-.tiles{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.tiles li{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--panel);font-weight:600;font-size:15px;line-height:1.4;min-height:92px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-.tiles li svg{color:var(--green)}
-.src{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.src span{border:1px solid var(--line);border-radius:30px;padding:4px 14px;font-size:14px;color:var(--soft);background:var(--panel)}
-@media(max-width:980px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="band" id="companies">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <span class="eyebrow" data-k="coe">للشركات</span>
-        <h2 style="margin-top:14px" data-k="coh">فرص المنافسات المطابقة لنشاطك، في بريدك كل صباح.</h2>
-        <p class="lede" data-k="cop">بدلاً من تصفّح مئات المنافسات المعلنة، تبدأ يومك بقائمة قصيرة مطابقة لمعاييرك.</p>
-        <div class="src"><span data-k="sr1">منصات المنافسات المعلنة في المملكة</span></div>
-      </div>
-      <ol class="steps">
+<section class="band tint" id="companies">
+  <div class="cols">
+    <span class="eyebrow" data-k="coe">للشركات</span>
+    <div class="main">
+      <h2 data-k="coh">فرص المنافسات المطابقة لنشاطك، في بريدك كل صباح.</h2>
+      <p class="lede" data-k="sr1">منصات المنافسات المعلنة في المملكة</p>
+    </div>
+  </div>
+  <ol class="steps">
         <li class="step"><span class="n"></span><small data-k="s1s">مرة واحدة</small><h3 data-k="s1h">عرّفنا بنشاطك</h3><p data-k="s1p">قطاعاتك ومناطقك وجملة عن حجم مشاريعك.</p></li>
         <li class="step"><span class="n"></span><small data-k="s2s">كل يوم عمل</small><h3 data-k="s2h">نفرز كل منافسة جديدة</h3><p data-k="s2p">نقيس مدى مطابقة كل منافسة لمعاييرك، ونستبعد ما لا يطابقها أو ما يقترب إغلاقه.</p></li>
         <li class="step"><span class="n"></span><small data-k="s3s">7:00 صباحاً</small><h3 data-k="s3h">تصلك الأعلى مطابقة</h3><p data-k="s3p">الجهة، الموقع، آخر موعد، قيمة الكراسة، ملخص، ورابط المنافسة.</p></li>
       </ol>
+  <div class="cols">
+    <span class="eyebrow" data-k="f5">القطاعات</span>
+    <ul class="main tiles" id="chips" aria-label="Sectors"></ul>
+  </div>
+  <div class="tdx">
+    <div class="cols">
+      <span class="eyebrow"></span>
+      <div class="main">
+        <h3 data-k="tdh">مثال لما سيصلك: 10 منافسات عامة من جهات وطنية</h3>
+        <p class="note" data-k="tdp">من آخر 100 منافسة معلنة في المملكة حتى 17 ديسمبر 2026، مرتبة حسب آخر موعد لتقديم العروض. اضغط أي منافسة لفتح صفحتها عبر القنوات الرسمية.</p>
+      </div>
     </div>
-    <ul class="tiles" id="chips" aria-label="Sectors"></ul>
-    <div class="tdx">
-      <h3 data-k="tdh">مثال لما سيصلك: 10 منافسات عامة من جهات وطنية</h3>
-      <p class="lede" data-k="tdp">من آخر 100 منافسة معلنة في المملكة حتى 17 ديسمبر 2026، مرتبة حسب آخر موعد لتقديم العروض. اضغط أي منافسة لفتح صفحتها عبر القنوات الرسمية.</p>
-      <div class="tdc" style="--rk:#0B6E50;--rc:#D6F2E6">
-        <div class="tdmo"><svg aria-hidden="true" width="100%" height="56"><defs><pattern id="td-route" width="120" height="56" patternUnits="userSpaceOnUse"><path d="M0 40 H40 V16 H80 V40 H120" fill="none" stroke="#2D4F80" stroke-width="6"/><circle cx="80" cy="16" r="6" fill="#34D399"/></pattern></defs><rect width="100%" height="56" fill="url(#td-route)"/></svg></div>
-        <div class="rgls tdls">
+    <div class="rgls tdls">
           <a href="https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=v5jSR02jBLG5QJ9lAKY*@@**Iw==" target="_blank" rel="noopener"><span class="rga">14<span data-k="tdl">يوماً متبقية</span></span><span class="rgb"><span class="rgt" data-k="tdt0">توسعة وترقية البنية التحتية التقنية</span><span class="tde" data-k="tde0">وزارة الاتصالات وتقنية المعلومات</span><span class="rgm" data-k="tdm0">تقنية المعلومات · قيمة الوثائق 800 ر.س</span><span class="rgm" data-k="tdr0">آخر موعد 31 ديسمبر 2026 · مرجع 261139012181</span></span></a>
           <a href="https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=9dj2ktWDfaes6QLnLI*@@**PBw==" target="_blank" rel="noopener"><span class="rga">29<span data-k="tdl">يوماً متبقية</span></span><span class="rgb"><span class="rgt" data-k="tdt1">خدمات تشغيل واستدامة أعمال نظام الموارد الحكومية في وزارة الخارجية</span><span class="tde" data-k="tde1">وزارة الخارجية</span><span class="rgm" data-k="tdm1">تقنية المعلومات · قيمة الوثائق 1,000 ر.س</span><span class="rgm" data-k="tdr1">آخر موعد 15 يناير 2027 · مرجع 260739006616</span></span></a>
           <a href="https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=1rRWJxhIa4Eq1U701QphNw==" target="_blank" rel="noopener"><span class="rga">29<span data-k="tdl">يوماً متبقية</span></span><span class="rgb"><span class="rgt" data-k="tdt2">تشغيل وصيانة شبكة المعلومات ومركز الحاسب الآلي والمراقبة التلفزيونية والشبكة الهاتفية</span><span class="tde" data-k="tde2">وزارة الداخلية</span><span class="rgm" data-k="tdm2">صيانة الأجهزة والمعدات · قيمة الوثائق 1,500 ر.س</span><span class="rgm" data-k="tdr2">آخر موعد 15 يناير 2027 · مرجع 260739008595</span></span></a>
@@ -256,63 +333,34 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
           <a href="https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=IWOMzPkOtjotRZOfLJHxlQ==" target="_blank" rel="noopener"><span class="rga">30<span data-k="tdl">يوماً متبقية</span></span><span class="rgb"><span class="rgt" data-k="tdt8">صيانة ونظافة المبنى الرئيسي للاتصالات والأنظمة الأمنية بوزارة الداخلية وإدارات المناطق</span><span class="tde" data-k="tde8">وزارة الداخلية</span><span class="rgm" data-k="tdm8">التشغيل والصيانة والنظافة · قيمة الوثائق 1,000 ر.س</span><span class="rgm" data-k="tdr8">آخر موعد 16 يناير 2027 · مرجع 260539001798</span></span></a>
           <a href="https://tenders.etimad.sa/Tender/DetailsForVisitor?STenderId=cNFg2c0zsKkFVu7iJaooqA==" target="_blank" rel="noopener"><span class="rga">31<span data-k="tdl">يوماً متبقية</span></span><span class="rgb"><span class="rgt" data-k="tdt9">صيانة وإصلاح الانكسارات والتسريبات في أنابيب المياه والصمامات بمنظومات الإنتاج في منطقة الرياض</span><span class="tde" data-k="tde9">الهيئة السعودية للمياه</span><span class="rgm" data-k="tdm9">التشغيل والصيانة · قيمة الوثائق 1,000 ر.س</span><span class="rgm" data-k="tdr9">آخر موعد 17 يناير 2027 · مرجع 261139012907</span></span></a>
         </div>
-      </div>
-      <p class="tdn" data-k="tdn">مثال توضيحي. التفاصيل من الإعلانات الرسمية وقد تتغير، والمعلومات لأغراض الاطلاع ولا تُعد توصية أو استشارة.</p>
-    </div>
+    <p class="tdn" data-k="tdn">مثال توضيحي. التفاصيل من الإعلانات الرسمية وقد تتغير، والمعلومات لأغراض الاطلاع ولا تُعد توصية أو استشارة.</p>
   </div>
 </section>
 
-<style>
-.invsec{background:var(--navy);color:#FFFFFF}
-.invsec .eyebrow{color:var(--signal)}
-.invsec .lede{color:#B8C4D0}
-.invsec .src span{background:transparent;border-color:#23364D;color:#C9D3DD}
-.icards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
-.icard{border:1px solid #23364D;border-radius:18px;padding:24px;background:#112238}
-.icard h3{font-size:20px;margin-bottom:6px}.icard p{color:#B8C4D0;font-size:15px}
-.icard svg{color:var(--signal);margin-bottom:14px}
-.invsec .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:36px}
-.invsec .btn{background:var(--signal);color:#0A141F}
-.invsec small{color:#8C9AA8;font-size:14px}
-@media(max-width:860px){.icards{grid-template-columns:minmax(0,1fr)}}
-.rgx{margin-top:56px}.rgx h3{font-size:24px;margin-bottom:8px}
-.regs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px;align-items:start;font-family:"IBM Plex Sans Arabic",Inter,Tahoma,sans-serif}
-.rg{background:#F6F5F1;color:#0B1A30;border-radius:18px;overflow:hidden;border:1px solid #23364D}
-.rgmo{background:#0B1A30;padding:14px 14px 0;line-height:0}.rgmo svg{display:block}
-.rg h4{font-size:19px;line-height:1.4;margin:0;padding:16px 16px 2px;font-weight:700}.rg h4 .rgk{color:var(--rk)}
-.rgls{display:grid;gap:8px;padding:12px}
-.rgls a{display:flex;gap:12px;align-items:center;padding:12px;background:#FFFFFF;border:1px solid #E3E1DA;border-radius:14px;color:inherit;text-decoration:none;min-height:44px}
-.rgls a:hover{border-color:var(--rk)}.rgls a:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
-.rga{flex:none;width:86px;text-align:center;background:var(--rc);color:var(--rk);border-radius:10px;padding:8px 2px;font-weight:700;font-size:24px;line-height:1.15}
-.rga span{display:block;font-size:12px;font-weight:600}
-.rgb{display:flex;flex-direction:column;gap:2px;min-width:0}.rgt{font-weight:700;font-size:15px;line-height:1.45}.rgm{font-size:13px;line-height:1.5;color:#5B6573}
-.rgn{margin-top:16px;font-size:14px;color:#8C9AA8}
-.tdx{margin-top:56px}.tdx h3{font-size:24px;margin-bottom:8px}
-.tdc{margin-top:28px;background:#0B1A30;border-radius:22px;padding:16px;font-family:"IBM Plex Sans Arabic",Inter,Tahoma,sans-serif}
-.tdmo{line-height:0;margin-bottom:14px;overflow:hidden}.tdmo svg{display:block}
-.tdls{grid-template-columns:repeat(2,minmax(0,1fr));background:#F6F5F1;border-radius:16px;color:#0B1A30}
-.tde{font-weight:600;font-size:13px;line-height:1.5;color:#0B6E50}
-.tdn{margin-top:16px;font-size:14px;color:var(--soft)}
-@media(max-width:860px){.tdls{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:980px){.regs{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band invsec" id="investors">
-  <div class="wrap">
+  <div class="cols">
     <span class="eyebrow" data-k="ive">للمستثمرين المحليين والدوليين</span>
-    <h2 style="margin-top:14px;max-width:18em" data-k="ivh">الفرص الاستثمارية المعلنة في المملكة، مطابقة لاهتماماتك.</h2>
-    <p class="lede" data-k="ivp">نتابع الفرص المعلنة في المملكة، ونرسل لك ما يطابق المجال والمدينة والميزانية التي تحددها، بالعربية والإنجليزية.</p>
-    <div class="src"><span data-k="ir1">منصات الفرص الاستثمارية المعلنة في المملكة</span></div>
-    <div class="icards">
-      <div class="icard"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3 data-k="ic1h">فرص بلدية وعقارية</h3><p data-k="ic1p">مواقع تجارية وسياحية وخدمية تطرحها الأمانات والجهات للاستثمار.</p></div>
-      <div class="icard"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg><h3 data-k="ic2h">فرص قطاعية</h3><p data-k="ic2p">مشاريع في الصناعة والسياحة واللوجستيات والطاقة وغيرها، للمستثمر المحلي والأجنبي.</p></div>
-      <div class="icard"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><h3 data-k="ic3h">ملخص وآخر موعد</h3><p data-k="ic3p">ملخص لكل فرصة من إعلانها الرسمي: الجهة والموقع والمدة وآخر موعد، ورابط للتقديم عبر القنوات الرسمية.</p></div>
+    <div class="main">
+      <h2 data-k="ivh">الفرص الاستثمارية المعلنة في المملكة، مطابقة لاهتماماتك.</h2>
+      <p class="lede" data-k="ivp">نتابع الفرص المعلنة في المملكة، ونرسل لك ما يطابق المجال والمدينة والميزانية التي تحددها، بالعربية والإنجليزية.</p>
+      <p class="note" data-k="ir1">منصات الفرص الاستثمارية المعلنة في المملكة</p>
     </div>
-    <div class="rgx">
-      <h3 data-k="rgh">مثال لما سيصلك: أكبر الفرص مساحةً حسب المنطقة</h3>
-      <p class="lede" data-k="rgp">أكبر خمس فرص استثمارية مساحةً من الفرص المعلنة المفتوحة في ثلاث مناطق، حتى 16 ديسمبر 2026. اضغط أي فرصة لفتح صفحتها عبر القنوات الرسمية.</p>
-      <div class="regs">
-      <article class="rg" style="--rk:#8F4519;--rc:#F4E3D2">
-        <div class="rgmo"><svg aria-hidden="true" width="100%" height="112"><defs><pattern id="rg-riyadh" width="92" height="112" patternUnits="userSpaceOnUse"><polygon points="12,36 12,26 24,26 24,16 36,16 36,6 56,6 56,16 68,16 68,26 80,26 80,36" fill="#CC9A6A"/><rect x="0" y="36" width="92" height="76" fill="#CC9A6A"/><rect x="0" y="41" width="92" height="4" fill="#FBF3E6"/><rect x="0" y="104" width="92" height="3" fill="#FBF3E6"/><polygon points="39,67 46,56 53,67" fill="#0B1A30"/><polygon points="29,83 36,72 43,83" fill="#0B1A30"/><polygon points="49,83 56,72 63,83" fill="#0B1A30"/><polygon points="19,99 26,88 33,99" fill="#0B1A30"/><polygon points="39,99 46,88 53,99" fill="#0B1A30"/><polygon points="59,99 66,88 73,99" fill="#0B1A30"/></pattern></defs><rect width="100%" height="112" fill="url(#rg-riyadh)"/></svg></div>
+  </div>
+  <div class="icards">
+      <div class="icard"><h3 data-k="ic1h">فرص بلدية وعقارية</h3><p data-k="ic1p">مواقع تجارية وسياحية وخدمية تطرحها الأمانات والجهات للاستثمار.</p></div>
+      <div class="icard"><h3 data-k="ic2h">فرص قطاعية</h3><p data-k="ic2p">مشاريع في الصناعة والسياحة واللوجستيات والطاقة وغيرها، للمستثمر المحلي والأجنبي.</p></div>
+      <div class="icard"><h3 data-k="ic3h">ملخص وآخر موعد</h3><p data-k="ic3p">ملخص لكل فرصة من إعلانها الرسمي: الجهة والموقع والمدة وآخر موعد، ورابط للتقديم عبر القنوات الرسمية.</p></div>
+    </div>
+  <div class="rgx">
+    <div class="cols">
+      <span class="eyebrow"></span>
+      <div class="main">
+        <h3 data-k="rgh">مثال لما سيصلك: أكبر الفرص مساحةً حسب المنطقة</h3>
+        <p class="note" data-k="rgp">أكبر خمس فرص استثمارية مساحةً من الفرص المعلنة المفتوحة في ثلاث مناطق، حتى 16 ديسمبر 2026. اضغط أي فرصة لفتح صفحتها عبر القنوات الرسمية.</p>
+      </div>
+    </div>
+    <div class="regs">
+      <article class="rg">
         <h4><span data-k="rgtop">أكبر 5 فرص مساحةً</span> <span class="rgk" data-k="rgr_riyadh">في منطقة الرياض</span></h4>
         <div class="rgls">
         <a href="https://furas.momah.gov.sa/opportunity/01-26-004204-14001?type=Investment" target="_blank" rel="noopener"><span class="rga">5.0<span data-k="rgum">مليون م²</span></span><span class="rgb"><span class="rgt" data-k="rgt0">تشغيل وصيانة مرمى النفايات لفرز وطمر النفايات (مخطط 1279)</span><span class="rgm" data-k="rgm0">الزلفي · 5,000,000 م² · عقد 3 سنوات</span><span class="rgm" data-k="rgn0">الكراسة 1,000 ر.س · يغلق بعد نحو 63 يوماً</span></span></a>
@@ -322,8 +370,7 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
         <a href="https://furas.momah.gov.sa/opportunity/06-26-189921-109001?type=Investment" target="_blank" rel="noopener"><span class="rga">100<span data-k="rguk">ألف م²</span></span><span class="rgb"><span class="rgt" data-k="rgt4">إقامة مركز إكثار كائنات فطرية (الضب) بمحافظة الدوادمي</span><span class="rgm" data-k="rgm4">الدوادمي · 100,000 م² · عقد 15 سنة</span><span class="rgm" data-k="rgn4">الكراسة 1,000 ر.س · يغلق بعد نحو 46 يوماً</span></span></a>
         </div>
       </article>
-      <article class="rg" style="--rk:#0B647F;--rc:#D8EEF4">
-        <div class="rgmo"><svg aria-hidden="true" width="100%" height="112"><defs><pattern id="rg-eastern" width="92" height="112" patternUnits="userSpaceOnUse"><path d="M0 10 Q11.5 0 23 10 T46 10 T69 10 T92 10 M0 24 Q11.5 14 23 24 T46 24 T69 24 T92 24" fill="none" stroke="#7FD0E3" stroke-width="3.5" stroke-linecap="round"/><rect x="0" y="36" width="92" height="76" fill="#EADFC8"/><rect x="0" y="36" width="92" height="5" fill="#7FD0E3"/><path d="M22 112 V72 Q22 58 46 46 Q70 58 70 72 V112 Z" fill="#0B1A30"/><path d="M22 72 Q22 58 46 46 Q70 58 70 72" fill="none" stroke="#7FD0E3" stroke-width="3"/><rect x="-4" y="60" width="8" height="52" fill="#7FD0E3"/><rect x="88" y="60" width="8" height="52" fill="#7FD0E3"/></pattern></defs><rect width="100%" height="112" fill="url(#rg-eastern)"/></svg></div>
+      <article class="rg">
         <h4><span data-k="rgtop">أكبر 5 فرص مساحةً</span> <span class="rgk" data-k="rgr_eastern">في المنطقة الشرقية</span></h4>
         <div class="rgls">
         <a href="https://furas.momah.gov.sa/opportunity/01-26-017001-17001?type=Investment" target="_blank" rel="noopener"><span class="rga">8.3<span data-k="rgum">مليون م²</span></span><span class="rgb"><span class="rgt" data-k="rgt5">تطوير مخطط المنح لضاحية هجر بمدينة الجفر</span><span class="rgm" data-k="rgm5">الأحساء · 8,270,700 م² · عقد 3 سنوات</span><span class="rgm" data-k="rgn5">الكراسة 10,000 ر.س · يغلق بعد نحو 89 يوماً</span></span></a>
@@ -333,8 +380,7 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
         <a href="https://furas.momah.gov.sa/opportunity/06-26-187433-4001?type=Investment" target="_blank" rel="noopener"><span class="rga">809<span data-k="rguk">ألف م²</span></span><span class="rgb"><span class="rgt" data-k="rgt9">تطوير البنية التحتية في مدينة حفر الباطن</span><span class="rgm" data-k="rgm9">حفر الباطن · 809,351 م² · عقد سنتين</span><span class="rgm" data-k="rgn9">الكراسة 1,000 ر.س · يغلق بعد 27 يوماً</span></span></a>
         </div>
       </article>
-      <article class="rg" style="--rk:#7A2E5A;--rc:#F3DEE9">
-        <div class="rgmo"><svg aria-hidden="true" width="100%" height="112"><defs><pattern id="rg-makkah" width="92" height="112" patternUnits="userSpaceOnUse"><polygon points="6,18 14,18 14,10 30,10 46,2 62,10 78,10 78,18 86,18 86,112 6,112" fill="#E3A6C6"/><rect x="14" y="26" width="64" height="50" fill="none" stroke="#0B1A30" stroke-width="2.5"/><polygon points="22,30 26,34 22,38 18,34" fill="#0B1A30"/><polygon points="30,30 34,34 30,38 26,34" fill="#0B1A30"/><polygon points="38,30 42,34 38,38 34,34" fill="#0B1A30"/><polygon points="46,30 50,34 46,38 42,34" fill="#0B1A30"/><polygon points="54,30 58,34 54,38 50,34" fill="#0B1A30"/><polygon points="62,30 66,34 62,38 58,34" fill="#0B1A30"/><polygon points="70,30 74,34 70,38 66,34" fill="#0B1A30"/><polygon points="22,38 26,42 22,46 18,42" fill="#0B1A30"/><polygon points="30,38 34,42 30,46 26,42" fill="#0B1A30"/><polygon points="38,38 42,42 38,46 34,42" fill="#0B1A30"/><polygon points="46,38 50,42 46,46 42,42" fill="#0B1A30"/><polygon points="54,38 58,42 54,46 50,42" fill="#0B1A30"/><polygon points="62,38 66,42 62,46 58,42" fill="#0B1A30"/><polygon points="70,38 74,42 70,46 66,42" fill="#0B1A30"/><polygon points="22,46 26,50 22,54 18,50" fill="#0B1A30"/><polygon points="30,46 34,50 30,54 26,50" fill="#0B1A30"/><polygon points="38,46 42,50 38,54 34,50" fill="#0B1A30"/><polygon points="46,46 50,50 46,54 42,50" fill="#0B1A30"/><polygon points="54,46 58,50 54,54 50,50" fill="#0B1A30"/><polygon points="62,46 66,50 62,54 58,50" fill="#0B1A30"/><polygon points="70,46 74,50 70,54 66,50" fill="#0B1A30"/><polygon points="22,54 26,58 22,62 18,58" fill="#0B1A30"/><polygon points="30,54 34,58 30,62 26,58" fill="#0B1A30"/><polygon points="38,54 42,58 38,62 34,58" fill="#0B1A30"/><polygon points="46,54 50,58 46,62 42,58" fill="#0B1A30"/><polygon points="54,54 58,58 54,62 50,58" fill="#0B1A30"/><polygon points="62,54 66,58 62,62 58,58" fill="#0B1A30"/><polygon points="70,54 74,58 70,62 66,58" fill="#0B1A30"/><polygon points="22,62 26,66 22,70 18,66" fill="#0B1A30"/><polygon points="30,62 34,66 30,70 26,66" fill="#0B1A30"/><polygon points="38,62 42,66 38,70 34,66" fill="#0B1A30"/><polygon points="46,62 50,66 46,70 42,66" fill="#0B1A30"/><polygon points="54,62 58,66 54,70 50,66" fill="#0B1A30"/><polygon points="62,62 66,66 62,70 58,66" fill="#0B1A30"/><polygon points="70,62 74,66 70,70 66,66" fill="#0B1A30"/><rect x="45" y="26" width="2.5" height="50" fill="#E3A6C6"/><rect x="6" y="78" width="80" height="3" fill="#FBF3E6"/><rect x="18" y="84" width="4" height="20" fill="#0B1A30"/><rect x="26" y="84" width="4" height="20" fill="#0B1A30"/><rect x="34" y="84" width="4" height="20" fill="#0B1A30"/><rect x="42" y="84" width="4" height="20" fill="#0B1A30"/><rect x="50" y="84" width="4" height="20" fill="#0B1A30"/><rect x="58" y="84" width="4" height="20" fill="#0B1A30"/><rect x="66" y="84" width="4" height="20" fill="#0B1A30"/><rect x="74" y="84" width="4" height="20" fill="#0B1A30"/><rect x="6" y="107" width="80" height="5" fill="#FBF3E6"/></pattern></defs><rect width="100%" height="112" fill="url(#rg-makkah)"/></svg></div>
+      <article class="rg">
         <h4><span data-k="rgtop">أكبر 5 فرص مساحةً</span> <span class="rgk" data-k="rgr_makkah">في منطقة مكة المكرمة</span></h4>
         <div class="rgls">
         <a href="https://furas.momah.gov.sa/opportunity/06-26-187433-9002?type=Investment" target="_blank" rel="noopener"><span class="rga">8.2<span data-k="rgum">مليون م²</span></span><span class="rgb"><span class="rgt" data-k="rgt10">تنفيذ أعمال إنارة الشوارع مع الربط بشبكة الخدمات العامة</span><span class="rgm" data-k="rgm10">الطائف · 8,213,122 م² · عقد سنتين</span><span class="rgm" data-k="rgn10">الكراسة 1,000 ر.س · يغلق بعد 11 يوماً</span></span></a>
@@ -345,46 +391,14 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
         </div>
       </article>
       </div>
-      <p class="rgn" data-k="rgn">مثال توضيحي. التفاصيل من الإعلانات الرسمية وقد تتغير، والمعلومات لأغراض الاطلاع ولا تُعد توصية أو استشارة.</p>
-    </div>
-    <div class="row"><a class="btn" href="#join" id="invcta" data-k="ivbtn">سجّل اهتمامك</a><small data-k="ivsoon">مسار المستثمرين يُطلق قريباً. سجّل الآن لتصلك الفرص أولاً.</small></div>
+    <p class="tdn" data-k="rgn">مثال توضيحي. التفاصيل من الإعلانات الرسمية وقد تتغير، والمعلومات لأغراض الاطلاع ولا تُعد توصية أو استشارة.</p>
   </div>
+  <a class="cta big" href="#join" id="invcta"><span class="ctatext"><small data-k="ivsoon">مسار المستثمرين يُطلق قريباً. سجّل الآن لتصلك الفرص أولاً.</small><span data-k="ivbtn">سجّل اهتمامك</span></span></a>
 </section>
 
-
-<style>
-.sec{background:var(--panel);border-block:1px solid var(--line)}
-.joinwrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
-.joinside{background:var(--navy);color:#FFFFFF;padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden;isolation:isolate}
-.joinside svg.route{position:absolute;inset-inline-start:-50px;bottom:-60px;width:300px;height:300px;color:#16294A;--signal:#16294A;z-index:-1}
-.joinside p{color:#B8C4D0}
-.form{padding:clamp(24px,4vw,48px);display:grid;gap:18px}
-.form label,.form legend{font-weight:600;font-size:15px}
-.form input[type=text],.form input[type=email],.form input[type=tel],.form select,.form textarea{width:100%;margin-top:6px;min-height:50px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
-.form textarea{min-height:90px}
-.form fieldset{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;margin:0}
-.form fieldset[hidden],.form label[hidden]{display:none}
-.boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px;margin-top:8px}
-.boxes label{font-weight:400;display:flex;gap:10px;align-items:center;min-height:40px;font-size:15px}
-.form input[type=checkbox]{width:20px;height:20px;accent-color:var(--deep);flex:none}
-.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:6px;border-radius:14px;background:var(--bg);border:1.5px solid var(--line)}
-.seg label{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;cursor:pointer;font-weight:600}
-.seg input{position:absolute;opacity:0;pointer-events:none}
-.seg label:has(input:checked){background:var(--navy);color:#fff}
-.seg label:has(input:focus-visible){outline:3px solid var(--signal);outline-offset:2px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400!important}
-.consent a{color:var(--green);font-weight:600}
-.msg{border-radius:12px;padding:16px;background:var(--mint);border:1px solid var(--line)}.msg[hidden]{display:none}
-.err{color:light-dark(#A12A1D,#F29483);font-size:14px}.err:empty{display:none}
-.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:900px){.joinwrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.boxes,.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band sec" id="join">
-  <div class="wrap joinwrap">
+<section class="band" id="join">
+  <div class="joinwrap">
     <div class="joinside">
-      <svg class="route" aria-hidden="true"><use href="#mark"/></svg>
       <h2 data-k="jh">ابدأ مع دال وي</h2>
       <p data-k="jp">للشركات: تجربة مجانية 14 يوماً، وتصلك أول رسالة خلال يوم عمل. للمستثمرين: سجّل اهتمامك لتصلك الفرص أولاً.</p>
     </div>
@@ -411,26 +425,16 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
       <label><span data-k="f7">جملة عنك (اختياري)</span><textarea id="about" placeholder="مثال: مقاول متوسط في الرياض متخصص في صيانة المباني"></textarea></label>
       <label class="consent"><input type="checkbox" id="consent" required><span><span data-k="f8">أوافق على استلام رسائل الفرص من دال وي، ويمكنني الإلغاء في أي وقت.</span> <a href="privacy.html" target="_blank" rel="noopener" data-k="f8b">سياسة الخصوصية</a></span></label>
       <p class="err" id="err" role="alert"></p>
-      <button class="btn" type="submit" id="submit">أرسل الطلب</button>
+      <button class="cta dark" type="submit" id="submit">أرسل الطلب</button>
       <div class="msg" id="msg" hidden role="status"></div>
     </form>
   </div>
 </section>
 
-<style>
-#faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
-#faq details{border-bottom:1px solid var(--line);padding:14px 0}
-#faq summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none}
-#faq summary::-webkit-details-marker{display:none}
-#faq summary::after{content:"+";font-size:24px;font-weight:400;color:var(--green)}
-#faq details[open] summary::after{content:"–"}
-#faq details p{color:var(--soft);margin-top:6px}
-@media(max-width:820px){#faq .wrap{grid-template-columns:minmax(0,1fr);gap:16px}}
-</style>
-<section class="band" id="faq">
-  <div class="wrap">
-    <div><span class="eyebrow" data-k="fqe">أسئلة</span><h2 style="margin-top:14px" data-k="fqh">قبل أن تبدأ</h2></div>
-    <div>
+<section class="band tint" id="faq">
+  <div class="cols">
+    <div class="faqhead"><span class="eyebrow" data-k="fqe">أسئلة</span><h2 data-k="fqh">قبل أن تبدأ</h2></div>
+    <div class="main faqlist">
       <details><summary data-k="q1">ما هي دال وي؟ وهل هي تابعة لجهة رسمية؟</summary><p data-k="a1">دال وي منصة مستقلة تجمع بيانات فرص المنافسات والاستثمار المعلنة في المملكة، وتطابقها مع اهتمامات الشركات والمستثمرين المسجلين. ليست تابعة لأي جهة أو منصة رسمية، والتقديم يتم مباشرة عبر القنوات الرسمية بعد التحقق من التفاصيل.</p></details>
       <details><summary data-k="q5">هل ما ترسلونه توصية أو استشارة؟</summary><p data-k="a5">لا. دال وي خدمة اشتراك شهري تفرز الفرص المعلنة وتطابقها مع المعايير التي تحددها، وترسلها لك مع ملخص وآخر موعد. لا نقدم توصيات أو استشارات، ولا نتوسط في أي صفقة، ولا نتقاضى عمولات. قرار التقديم والتحقق من الشروط يعود لك، والتقديم يتم مباشرة عبر القنوات الرسمية.</p></details>
       <details><summary data-k="q2">متى تصلني الرسائل؟</summary><p data-k="a2">الأحد إلى الخميس، 7 صباحاً بتوقيت الرياض. إذا لم توجد فرص مناسبة لك، لا نرسل شيئاً.</p></details>
@@ -440,23 +444,20 @@ body.pat .hero,body.pat .foot,body.pat .joinside,body.pat .invsec{background-ima
   </div>
 </section>
 
-<style>
-.foot{background:var(--navy);color:#B8C4D0;font-size:14px}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between;align-items:flex-start}
-.foot .logo{color:#FFFFFF}
-.foot a{color:#FFFFFF}
-.foot p{margin-top:6px}
-</style>
-<footer class="foot band" style="padding-block:44px">
-  <div class="wrap">
-    <div>
-      <a class="logo" href="#top" aria-label="Dallway · دال وي" id="logoFoot"></a>
-      <p data-k="ft1" style="max-width:34em;margin-top:12px">منصة مستقلة تجمع بيانات فرص المنافسات والاستثمار المعلنة في المملكة وتطابقها مع اهتمامات الشركات والمستثمرين. غير تابعة لأي جهة رسمية. المعلومات المرسلة لأغراض الاطلاع ولا تُعد توصية أو استشارة، ولا تتوسط دال وي في أي صفقة.</p>
+<footer class="foot">
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="footin">
+    <div class="footcta">
+      <p class="footline" data-k="h1a">دليلك إلى الفرص.</p>
+      <a class="cta" href="#join" data-k="cta0">ابدأ مجاناً</a>
     </div>
-    <div><p><a href="mailto:hello@dallway.com">hello@dallway.com</a></p><p data-k="ft2">الرياض، المملكة العربية السعودية</p><p><a href="privacy.html" data-k="ft3">سياسة الخصوصية</a></p><p>© <span id="yr">2026</span> Dallway</p></div>
+    <div class="footmeta">
+      <a class="logo" href="#top" aria-label="Dallway · دال وي" id="logoFoot"><span class="lg" dir="ltr"><svg class="lgm" aria-hidden="true"><use href="#mark"/></svg><span class="lgw">Dall<br>way</span><span class="lgr"></span><span class="lga" dir="rtl" lang="ar">دال<br>وي</span></span></a>
+      <p class="ft1" data-k="ft1">منصة مستقلة تجمع بيانات فرص المنافسات والاستثمار المعلنة في المملكة وتطابقها مع اهتمامات الشركات والمستثمرين. غير تابعة لأي جهة رسمية. المعلومات المرسلة لأغراض الاطلاع ولا تُعد توصية أو استشارة، ولا تتوسط دال وي في أي صفقة.</p>
+      <div class="contact"><p><a href="mailto:hello@dallway.com">hello@dallway.com</a></p><p data-k="ft2">الرياض، المملكة العربية السعودية</p><p><a href="privacy.html" data-k="ft3">سياسة الخصوصية</a></p><p>© <span id="yr">2026</span> Dallway</p></div>
+    </div>
   </div>
 </footer>
-
 <script>
 {
 // Paste your form endpoint here (e.g. https://formspree.io/f/xxxxxxx) to receive sign-ups. Empty = not connected yet.
@@ -500,6 +501,7 @@ const regions = [['','كل المناطق','All regions'],['الرياض','ال�
 
 const en = {
   brand:'dallway.',brand2:'dallway',
+  ide:'The idea',idh:'Hundreds of announcements. You only need the few that fit.',idp:'Every opportunity carries a match score from 0 to 10. If nothing fits you that day, we send nothing.',idl:'See how it works',pa3:'A daily email at 7:00 am',num:'Numbers',
   nav1:'For companies',nav2:'For investors',nav4:'FAQ',cta0:'Start free',
   eye:'Your guide to opportunity in Saudi Arabia',h1a:'Your way to opportunity.',h1b:'Before everyone else.',
   lead:'We track tender and investment opportunities announced in Saudi Arabia and send you the ones that match the criteria you set, with a clear summary and the deadline.',
@@ -612,92 +614,6 @@ form.addEventListener('submit', async ev => {
   }
   msg.hidden = false; submit.disabled = false;
 });
-
-
-
-
-// ---- Emblem frame options ----
-let embOpt = 3;
-try { const se = parseInt(null, 10); if (se >= 1 && se <= 5) embOpt = se; } catch (e) {}
-const embNames = ['', 'مربع ممتلئ · Solid box', 'إطار رفيع · Fine outline', 'خلفية فاتحة مع D الاسم · Soft tint, wordmark D', 'دائرة رفيعة · Fine circle', 'بدون إطار · No frame'];
-// ---- D integration options ----
-let dOpt = 1;
-try { const sd = parseInt(null, 10); if (sd >= 1 && sd <= 5) dOpt = sd; } catch (e) {}
-const dNames = ['', 'D المصمم · Designed D', 'D من نفس الخط · Native D', 'الحروف على القاعدة · Letters on the base', 'D ملتصق بـ all · Tight ligature', 'أحرف كبيرة · DALL·WAY caps'];
-// ---- Line options ----
-let lineOpt = 3;
-try { const sl = parseInt(null, 10); if (sl >= 0 && sl <= 5) lineOpt = sl; } catch (e) {}
-const lineNames = ['بدون خط · No line', 'خط رفيع تحت الشعار · Hairline', 'السهم الحاد · The spear', 'قاعدة الدال الممتدة · The base bar', 'الكشيدة · Kashida', 'خط حاد تحت الاسم · Sharp underline'];
-// ---- Logo 4B options (A–F) ----
-const DPATH = 'M0 0 H24 C48 0 58 14 58 32 C58 50 48 64 24 64 H-6.5 V55 H0 Z M9.6 9 H24 C38.5 9 47.5 17 47.5 32 C47.5 47 38.5 55 24 55 H9.6 Z';
-const Dsvg = (inner) => '<svg class="D" viewBox="-12.5 0 70.5 64" aria-hidden="true"><path fill-rule="evenodd" d="' + DPATH + '" fill="currentColor"/><rect x="-12.5" y="55" width="6.5" height="9" style="fill:var(--signal)"/>' + (inner ? '<path d="M21 19 H34 V45 H16" style="stroke:var(--signal)" stroke-width="4.6" fill="none" stroke-linecap="square"/>' : '') + '</svg>';
-const DTHIN = 'M0 0 H24 C48 0 58 14 58 32 C58 50 48 64 24 64 H-6.5 V58.2 H0 Z M6.2 5.8 H24 C42 5.8 52.2 16 52.2 32 C52.2 48 42 58.2 24 58.2 H6.2 Z';
-const emb = (round) => { const thin = embOpt !== 1 && embOpt !== 3; const tipY = thin ? 58.2 : 55, tipH = thin ? 5.8 : 9; return '<span class="emb e' + embOpt + (round ? ' round' : '') + '"><svg viewBox="-12.5 0 70.5 64" aria-hidden="true"><path fill-rule="evenodd" d="' + (thin ? DTHIN : DPATH) + '" fill="currentColor"/><rect x="-12.5" y="' + tipY + '" width="6.5" height="' + tipH + '" style="fill:var(--signal)"/></svg></span>'; };
-const wayHTML = (n) => n === 2 ? '<span class="sp"></span>' : '';
-const nameHTML = (opt) => '<span class="nm"><span class="lar" dir="rtl" lang="ar">دال<span class="dt"></span>وي</span>' + (lineOpt === 4 ? '<span class="kd"></span>' : '') + '<span class="len" dir="ltr"><span class="dall">' + (dOpt === 2 ? 'D' : Dsvg(opt === 'C')) + (dOpt === 5 ? 'ALL' : 'all') + '</span><span class="dt"></span>' + (dOpt === 5 ? 'WAY' : 'way') + '</span>' + wayHTML(lineOpt) + ((opt === 'B' || opt === 'E') ? '<span class="rule"></span><span class="ds" dir="rtl" lang="ar">فرص المنافسات والاستثمار</span><span class="dse" dir="ltr">TENDER &amp; INVESTMENT OPPORTUNITIES</span>' : '') + '</span>';
-const optNames = { A: ['الرمز مع الاسم', 'Emblem + name'], B: ['مع الوصف', 'With descriptor'], C: ['الدال في القلب', 'Dal in the counter'], D: ['على النقش', 'On the pattern'], E: ['التوقيع الكامل', 'Full signature'], F: ['الختم الدائري', 'Round emblem'] };
-const patSVG = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="92" height="88" viewBox="0 0 92 88"><g fill="#ffffff" fill-opacity="0.055"><g transform="translate(8 6) scale(0.32)"><path fill-rule="evenodd" d="' + DPATH.replace('H-6.5','H-12.5') + '"/></g><g transform="translate(54 50) scale(0.32)"><path fill-rule="evenodd" d="' + DPATH.replace('H-6.5','H-12.5') + '"/></g></g></svg>') + '")';
-document.documentElement.style.setProperty('--pat', patSVG);
-function setLogo(opt) {
-  curOpt = opt;
-  const html = '<span class="lg g" dir="ltr"><svg class="gm" viewBox="0 0 72 64" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="10" d="M22 5 H36 C55 5 66 15 66 32 C66 49 55 59 36 59 H2"/><rect x="22" y="20" width="10" height="24" style="fill:var(--signal)"/></svg><span class="gw">DALLWAY</span><span class="gr"></span><span class="ga" dir="rtl" lang="ar">دال وي</span></span>';
-  document.getElementById('logoHead').innerHTML = html;
-  document.getElementById('logoFoot').innerHTML = html;
-  document.body.classList.toggle('pat', opt === 'D');
-  document.querySelectorAll('.pick [data-opt]').forEach(b => b.setAttribute('aria-pressed', b.dataset.opt === opt ? 'true' : 'false'));
-  (document.getElementById('pickName') || {}).textContent = opt + ' · ' + optNames[opt][0] + ' · ' + optNames[opt][1];
-  try { void (opt); } catch (e) {}
-}
-document.querySelectorAll('.pick [data-opt]').forEach(b => b.addEventListener('click', () => setLogo(b.dataset.opt)));
-let startOpt = 'A';
-try { const saved = null; if (saved && optNames[saved]) startOpt = saved; } catch (e) {}
-let curOpt = startOpt;
-function setLine(n) {
-  lineOpt = n; setLogo(curOpt);
-  document.querySelectorAll('.pick [data-line]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.line === n ? 'true' : 'false'));
-  (document.getElementById('lineName') || {}).textContent = n + ' · ' + lineNames[n];
-  try { void (n); } catch (e) {}
-}
-document.querySelectorAll('.pick [data-line]').forEach(b => b.addEventListener('click', () => setLine(+b.dataset.line)));
-setLine(lineOpt);
-function setD(n) {
-  dOpt = n; setLogo(curOpt);
-  document.querySelectorAll('.pick [data-d]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.d === n ? 'true' : 'false'));
-  (document.getElementById('dName') || {}).textContent = n + ' · ' + dNames[n];
-  try { void (n); } catch (e) {}
-}
-document.querySelectorAll('.pick [data-d]').forEach(b => b.addEventListener('click', () => setD(+b.dataset.d)));
-setD(dOpt);
-function setEmb(n) {
-  embOpt = n; setLogo(curOpt);
-  document.querySelectorAll('.pick [data-emb]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.emb === n ? 'true' : 'false'));
-  (document.getElementById('embName') || {}).textContent = n + ' · ' + embNames[n];
-  try { void (n); } catch (e) {}
-}
-document.querySelectorAll('.pick [data-emb]').forEach(b => b.addEventListener('click', () => setEmb(+b.dataset.emb)));
-setEmb(embOpt);
-
-// ---- Colour options ----
-const palettes = {
-  1: ['كحلي وأخضر', 'Navy & Green', { navy: '#0D1B2A', signal: '#12B886', deep: '#0B6E50', mintl: '#D6F2E6' }],
-  2: ['ليلي وزمردي', 'Midnight & Emerald', { navy: '#0A2540', signal: '#10B981', deep: '#047857', mintl: '#D1FAE5' }],
-  3: ['فحمي وفيروزي', 'Charcoal & Teal', { navy: '#1F2933', signal: '#14B8A6', deep: '#0F766E', mintl: '#CCFBF1' }],
-  4: ['أخضر سعودي وذهبي', 'Saudi Green & Gold', { navy: '#0B3D2E', signal: '#C9A227', deep: '#7A5F0E', mintl: '#F4EBCB' }],
-  5: ['أزرق حبري ونعناعي', 'Ink Blue & Mint', { navy: '#13294B', signal: '#34D399', deep: '#047857', mintl: '#D1FAE5' }],
-  6: ['أسود وأخضر', 'Black & Green', { navy: '#111111', signal: '#22C55E', deep: '#15803D', mintl: '#DCFCE7' }],
-  7: ['ليلي ونحاسي', 'Midnight & Brass', { navy: '#0B1A30', signal: '#C9A66B', deep: '#7A5C2E', mintl: '#F1E6D0' }],
-};
-function setPalette(n) {
-  const v = palettes[n][2], r = document.documentElement.style;
-  r.setProperty('--navy', v.navy); r.setProperty('--signal', v.signal); r.setProperty('--deep', v.deep); r.setProperty('--mintl', v.mintl);
-  document.querySelectorAll('.pick [data-pal]').forEach(b => b.setAttribute('aria-pressed', b.dataset.pal == n ? 'true' : 'false'));
-  (document.getElementById('palName') || {}).textContent = n + ' · ' + palettes[n][0] + ' · ' + palettes[n][1] + ' — ' + v.navy + ' / ' + v.signal;
-  try { void (n); } catch (e) {}
-}
-document.querySelectorAll('.pick [data-pal]').forEach(b => b.addEventListener('click', () => setPalette(b.dataset.pal)));
-let startPal = 7;
-try { const sp = null; if (sp && palettes[sp]) startPal = sp; } catch (e) {}
-setPalette(startPal);
 }
 </script>
 </body>
