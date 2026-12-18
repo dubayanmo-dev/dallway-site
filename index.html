@@ -682,8 +682,8 @@ a.closed{opacity:.55}
 </footer>
 <script>
 {
-// Paste your form endpoint here (e.g. https://formspree.io/f/xxxxxxx) to receive sign-ups. Empty = not connected yet.
-const FORM_ENDPOINT = '';
+// Sign-ups post to the Brevo form 'Dallway website sign-up' (list: Dallway website sign-ups). Empty = not connected.
+const FORM_ENDPOINT = 'https://6eebb762.sibforms.com/serve/MUIFAFurNdcAG93I84BkrkT9CBrsbnj9_xBGGh2j8lVtIPF0RRNW7XIcphxs16XVS2RnZJN0U0NsF-FKbfDdE3DGBjlt8lGGOuOKA_9rrWkReywdngmqoB1urAWdaQU_UUeE_Qsgz5bbRqgU1_EyMwpKP-O2VF4opTZEu_FI2U4Evn-5Kr1elqaZvXn5aNtGPF-RdM3YyZoYciOkMA==';
 
 const sectors = [
   ['contracting','المقاولات والإنشاءات','Contracting & construction'],
@@ -834,8 +834,11 @@ form.addEventListener('submit', async ev => {
   }
   submit.disabled = true;
   try {
-    const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-    if (!r.ok) throw new Error(r.status);
+    const fd = new FormData(), map = { EMAIL: data.email, FIRSTNAME: data.name, COMPANY: data.company, SIGNUP_TYPE: data.type, SECTORS: data.sectors, INTERESTS: data.interests, SAUDI_REGION: data.region, HOME_COUNTRY: data.country, ABOUT: data.about, SITE_LANG: data.lang, PHONE_TEXT: data.phone, email_address_check: '', locale: 'en' };
+    Object.keys(map).forEach(k => fd.append(k, map[k]));
+    const r = await fetch(FORM_ENDPOINT + '?isAjax=1', { method: 'POST', body: fd });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.success) throw new Error(r.status);
     form.reset(); render();
     msg.textContent = t === 'company'
       ? T('وصلنا طلبك. ستصلك أول رسالة خلال يوم عمل على ' + data.email + '.', 'Got it. Your first email arrives within one working day at ' + data.email + '.')
